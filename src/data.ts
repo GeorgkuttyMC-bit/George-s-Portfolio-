@@ -8,6 +8,7 @@ export const personalInfo = {
   linkedin: "https://www.linkedin.com/in/georgekutty-m-c-16886193/",
   behance: "https://www.behance.net/Georgecreativelab",
   youtube: "https://youtube.com/@georgescreativestudio",
+  instagram: "https://instagram.com/georgecreativestudio?psln=MWJjdmU0ZXVqMXZhdQ%3D%3D",
   about: "Senior graphic design specialist with more than 10 years of experience in managing graphic design projects from inception to execution. Certified in Adobe AI Software like Adobe Firefly & Adobe Aero (Augmented Reality). Extensive experience in managing other designers and teams, with a deep understanding of Adobe Creative Suite, Infographic Design, and Generative AI workflows.",
 };
 
@@ -308,3 +309,247 @@ export const youtubeVideos = [
     videoId: "dQw4w9WgXcQ"
   }
 ];
+
+export const aiArtworks = [
+  {
+    id: 1,
+    title: "Oru Pushpam Mathram Enn",
+    subtitle: "Malayalam Poetry & Floral AI Art",
+    shortcode: "DYSNrChTzIg",
+    url: "https://www.instagram.com/reel/DYSNrChTzIg/?mdxt=NHdybnlyc25nNXI=",
+    image: "/reels/reel-1.jpg",
+    gradient: "from-rose-600 via-pink-600 to-amber-500",
+    tags: ["Generative AI", "Poetry", "Floral Art"]
+  },
+  {
+    id: 2,
+    title: "Celestial Dreamscape",
+    subtitle: "Cosmic AI Generative World",
+    shortcode: "DYXXlINTxWD",
+    url: "https://www.instagram.com/reel/DYXXlINTxWD/?xtok=ejAxb2VvdTZiN204",
+    image: "/reels/reel-2.jpg",
+    gradient: "from-indigo-600 via-purple-600 to-pink-500",
+    tags: ["Cosmic", "Surreal", "AI Motion"]
+  },
+  {
+    id: 3,
+    title: "Love Is The Wind",
+    subtitle: "Ethereal Motion Painting",
+    shortcode: "DYchRliTIyW",
+    url: "https://www.instagram.com/reel/DYchRliTIyW/?rpxt=MWRhMzR0Z2s2YnJnOA==",
+    image: "/reels/reel-3.jpg",
+    gradient: "from-teal-600 via-emerald-600 to-cyan-500",
+    tags: ["Ethereal", "Romance", "Visual Art"]
+  },
+  {
+    id: 4,
+    title: "Beautiful Verse Of Love",
+    subtitle: "Romantic Cinematic AI Visual",
+    shortcode: "DYhz4j8zd6f",
+    url: "https://www.instagram.com/reel/DYhz4j8zd6f/?psln=MTRjNmQ2NHBscHozdw==",
+    image: "/reels/reel-4.jpg",
+    gradient: "from-fuchsia-600 via-rose-600 to-amber-600",
+    tags: ["Cinematic", "Poetic", "AI Film"]
+  },
+  {
+    id: 5,
+    title: "Indirayo Ival Sundariyo",
+    subtitle: "Classical Divine Aesthetics",
+    shortcode: "DYqgeKcT2hI",
+    url: "https://www.instagram.com/reel/DYqgeKcT2hI/?dlrf=Z2tvajJyYWsydGNy",
+    image: "/reels/reel-5.jpg",
+    gradient: "from-amber-600 via-orange-600 to-yellow-500",
+    tags: ["Classical", "Mythic", "Divine"]
+  },
+  {
+    id: 6,
+    title: "Njan Gandharvan Tribute",
+    subtitle: "Padmarajan Cinematic Homage",
+    shortcode: "DYtCWUazNUp",
+    url: "https://www.instagram.com/reel/DYtCWUazNUp/?xtok=MWl6bTZvZzg0MHF1Mw==",
+    image: "/reels/reel-6.jpg",
+    gradient: "from-purple-800 via-violet-600 to-indigo-600",
+    tags: ["Cinema", "Tribute", "Padmarajan"]
+  },
+  {
+    id: 7,
+    title: "James & Alice Reimagined",
+    subtitle: "Emotional Drama & Visual Narrative",
+    shortcode: "DYvokGGzPf6",
+    url: "https://www.instagram.com/reel/DYvokGGzPf6/?srtk=dml4bDA5c3loMjU4",
+    image: "/reels/reel-7.jpg",
+    gradient: "from-blue-700 via-sky-600 to-teal-500",
+    tags: ["Drama", "Reimagined", "AI Visuals"]
+  },
+  {
+    id: 8,
+    title: "Cosmic Odyssey",
+    subtitle: "Deep Space AI Motion",
+    shortcode: "DYyKvIzTXqm",
+    url: "https://www.instagram.com/reel/DYyKvIzTXqm/?cplk=emZ6dWp0YWg3dmM3",
+    image: "/reels/reel-8.jpg",
+    gradient: "from-violet-700 via-purple-700 to-pink-600",
+    tags: ["Deep Space", "Astral", "Generative"]
+  },
+  {
+    id: 9,
+    title: "Eternal Fire & Soul",
+    subtitle: "Destiny & Atmospheric Twilight",
+    shortcode: "DZK2LfYyIEr",
+    url: "https://www.instagram.com/reel/DZK2LfYyIEr/?psln=MWJubzFrMmdyaW5zbw==",
+    image: "/reels/reel-9.jpg",
+    gradient: "from-red-600 via-orange-600 to-amber-500",
+    tags: ["Destiny", "Fire", "Twilight"]
+  },
+  {
+    id: 10,
+    title: "Silent Glances",
+    subtitle: "Intimate Warmth & Serenity",
+    shortcode: "DZNZol6TEPL",
+    url: "https://www.instagram.com/reel/DZNZol6TEPL/?rpxt=cjVzanVzbHc3MGk3",
+    image: "/reels/reel-10.jpg",
+    gradient: "from-pink-700 via-rose-600 to-orange-400",
+    tags: ["Serenity", "Intimacy", "Soft Glow"]
+  },
+  {
+    id: 11,
+    title: "No Heart Like Yours",
+    subtitle: "Soulful AI Romance & Light",
+    shortcode: "DZkqjf8TXCh",
+    url: "https://www.instagram.com/reel/DZkqjf8TXCh/?mdxt=MnR3czkxZWx1ZWZ5",
+    image: "/reels/reel-11.jpg",
+    gradient: "from-rose-600 via-red-600 to-purple-600",
+    tags: ["Romance", "Illumination", "AI Reel"]
+  },
+  {
+    id: 12,
+    title: "She Was Like The Rain",
+    subtitle: "Atmospheric Rain & Melancholy",
+    shortcode: "DZoVKofzE8S",
+    url: "https://www.instagram.com/reel/DZoVKofzE8S/?srtk=eW0yOWRhZGc2bW9x",
+    image: "/reels/reel-12.jpg",
+    gradient: "from-cyan-700 via-blue-700 to-slate-800",
+    tags: ["Rain", "Atmosphere", "Melancholy"]
+  },
+  {
+    id: 13,
+    title: "She Was A Poem",
+    subtitle: "Lyrical Portrait & Ethereal Mist",
+    shortcode: "DaGFC7tTQai",
+    url: "https://www.instagram.com/reel/DaGFC7tTQai/?dlrf=bzN4MTl1YW1iNnph",
+    image: "/reels/reel-13.jpg",
+    gradient: "from-violet-600 via-fuchsia-600 to-indigo-800",
+    tags: ["Poem", "Portrait", "Mist"]
+  },
+  {
+    id: 14,
+    title: "Golden Horizons",
+    subtitle: "Mythic Generative Landscape",
+    shortcode: "Da4Sx2qTQHf",
+    url: "https://www.instagram.com/reel/Da4Sx2qTQHf/?obrf=MTY3dmU2ZG9nbGQydA==",
+    image: "/reels/reel-14.jpg",
+    gradient: "from-amber-500 via-yellow-600 to-orange-700",
+    tags: ["Golden", "Horizon", "Landscape"]
+  },
+  {
+    id: 15,
+    title: "Khalifa: The Ruler Style",
+    subtitle: "Regal Elegance & AI Fashion",
+    shortcode: "DcV8RuTTWlQ",
+    url: "https://www.instagram.com/reel/DcV8RuTTWlQ/?psln=dzR1bDk2aTJxaGU2",
+    image: "/reels/reel-15.jpg",
+    gradient: "from-emerald-700 via-teal-700 to-cyan-600",
+    tags: ["Royalty", "Regal", "AI Fashion"]
+  },
+  {
+    id: 16,
+    title: "Shadows & Illusions",
+    subtitle: "Noir Generative AI Aesthetics",
+    shortcode: "DcjBLTWTd6I",
+    url: "https://www.instagram.com/reel/DcjBLTWTd6I/?exln=dnoza3FodGlvcnc5",
+    image: "/reels/reel-16.jpg",
+    gradient: "from-slate-700 via-neutral-800 to-zinc-900",
+    tags: ["Noir", "Shadows", "Minimalist"]
+  },
+  {
+    id: 17,
+    title: "When Silence Speaks",
+    subtitle: "Minimalist Cinematic Stillness",
+    shortcode: "DdeOmOfTrOC",
+    url: "https://www.instagram.com/reel/DdeOmOfTrOC/?xtok=eWtid2szOHEybWVj",
+    image: "/reels/reel-17.jpg",
+    gradient: "from-blue-900 via-indigo-900 to-purple-900",
+    tags: ["Silence", "Cinematic", "Stillness"]
+  },
+  {
+    id: 18,
+    title: "Chrysalis of Light",
+    subtitle: "Radiant Particle Luminescence",
+    shortcode: "DdkpN68T4kj",
+    url: "https://www.instagram.com/reel/DdkpN68T4kj/?psln=MTlwMzFuY3A5eXRwYQ==",
+    image: "/reels/reel-18.jpg",
+    gradient: "from-pink-600 via-purple-600 to-indigo-700",
+    tags: ["Luminescence", "Particles", "Glow"]
+  },
+  {
+    id: 19,
+    title: "Vortex of Dreams",
+    subtitle: "Surreal Motion Tapestry",
+    shortcode: "DdtyJ4pT3Kn",
+    url: "https://www.instagram.com/reel/DdtyJ4pT3Kn/?mdxt=cW8xOG1hNWhqMzNm",
+    image: "/reels/reel-19.jpg",
+    gradient: "from-teal-700 via-cyan-700 to-blue-800",
+    tags: ["Vortex", "Dreams", "Surrealism"]
+  },
+  {
+    id: 20,
+    title: "Crimson Horizon",
+    subtitle: "Epic Sunset Cinematic Reel",
+    shortcode: "DeFJUo-THNe",
+    url: "https://www.instagram.com/reel/DeFJUo-THNe/?srtk=MmljdThtOXl1N3hj",
+    image: "/reels/reel-20.jpg",
+    gradient: "from-red-700 via-rose-700 to-orange-600",
+    tags: ["Crimson", "Sunset", "Epic"]
+  },
+  {
+    id: 21,
+    title: "En Jeevane",
+    subtitle: "Soulful Melodic Rhythm & AI Art",
+    shortcode: "DeLykvMTeRh",
+    url: "https://www.instagram.com/reel/DeLykvMTeRh/?obrf=djE4cXdjMzUxYXc5",
+    image: "/reels/reel-21.jpg",
+    gradient: "from-purple-700 via-pink-700 to-rose-600",
+    tags: ["Melody", "Soul", "Rhythm"]
+  },
+  {
+    id: 22,
+    title: "Echoes of Eternity",
+    subtitle: "Fantasy Mythos & Sacred Art",
+    shortcode: "DePSECdzG3O",
+    url: "https://www.instagram.com/reel/DePSECdzG3O/?obrf=MTRqejZzbGNqZGVvcA==",
+    image: "/reels/reel-22.jpg",
+    gradient: "from-amber-700 via-rose-800 to-purple-900",
+    tags: ["Mythos", "Fantasy", "Eternity"]
+  },
+  {
+    id: 23,
+    title: "Neon Mirage",
+    subtitle: "Cybernetic AI Visuals & Glow",
+    shortcode: "Dea3_U2Tq6r",
+    url: "https://www.instagram.com/reel/Dea3_U2Tq6r/?exln=MTR5b3YwZHhhOXdzeQ==",
+    image: "/reels/reel-23.jpg",
+    gradient: "from-cyan-600 via-fuchsia-600 to-purple-700",
+    tags: ["Cyberpunk", "Neon", "Mirage"]
+  },
+  {
+    id: 24,
+    title: "Dawn of Creation",
+    subtitle: "Ethereal Abstract Symphony",
+    shortcode: "DedVKsmTy0C",
+    url: "https://www.instagram.com/reel/DedVKsmTy0C/?mdxt=MWNzM3czYWw2dW1wOA==",
+    image: "/reels/reel-24.jpg",
+    gradient: "from-indigo-600 via-pink-600 to-amber-500",
+    tags: ["Dawn", "Creation", "Abstract"]
+  }
+];
+

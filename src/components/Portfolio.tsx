@@ -61,9 +61,14 @@ export default function Portfolio() {
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
+          whileHover={{ 
+            scale: 1.012, 
+            y: -4, 
+            transition: { duration: 0.3, ease: "easeOut" } 
+          }}
           className="mb-20"
         >
-          <div className="group relative rounded-3xl overflow-hidden bg-neutral-900 border border-white/10 hover:border-blue-500/50 transition-all shadow-2xl">
+          <div className="group relative rounded-3xl overflow-hidden bg-neutral-900 border border-white/10 hover:border-blue-500/50 transition-all duration-300 shadow-2xl hover:shadow-blue-500/20">
             <div className="flex flex-col md:flex-row h-full">
               <div className="md:w-1/2 aspect-[16/9] md:aspect-auto md:min-h-[500px] overflow-hidden relative bg-neutral-950">
                 <div className="absolute inset-0 flex items-center justify-center">
@@ -124,7 +129,7 @@ export default function Portfolio() {
             </button>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4 py-2">
             <AnimatePresence mode="popLayout">
               {visibleItems.map((work, idx) => (
                 <motion.a
@@ -135,17 +140,23 @@ export default function Portfolio() {
                   initial={{ opacity: 0, scale: 0.8, x: 50 }}
                   animate={{ opacity: 1, scale: 1, x: 0 }}
                   exit={{ opacity: 0, scale: 0.8, x: -50 }}
+                  whileHover={{
+                    scale: 1.035,
+                    y: -6,
+                    transition: { duration: 0.25, ease: "easeOut" }
+                  }}
+                  whileTap={{ scale: 0.98 }}
                   transition={{ duration: 0.5, delay: idx * 0.1 }}
-                  className="group block relative rounded-2xl overflow-hidden bg-neutral-900 border border-white/5 hover:border-white/20 transition-all focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  className="group block relative rounded-2xl overflow-hidden bg-neutral-900 border border-white/5 hover:border-blue-500/40 hover:shadow-2xl hover:shadow-blue-500/15 hover:z-20 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
                 >
                   <div className="aspect-[4/3] sm:aspect-[3/4] overflow-hidden relative">
                     <div className="absolute inset-0 bg-neutral-900 animate-pulse" />
                     <img 
                       src={work.image} 
                       alt={work.title}
-                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 relative z-10"
+                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-108 relative z-10"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-neutral-950 via-neutral-950/40 to-transparent opacity-90 z-20" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-neutral-950 via-neutral-950/40 to-transparent opacity-90 group-hover:opacity-80 transition-opacity duration-300 z-20" />
                   </div>
                   
                   <div className="absolute bottom-0 left-0 right-0 p-4 z-30">

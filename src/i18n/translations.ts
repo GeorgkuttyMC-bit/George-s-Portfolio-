@@ -58,6 +58,12 @@ export const translations = {
       description: 'A showcase of my recent design projects and brand identity creations.',
       viewAll: 'View Full Behance Portfolio'
     },
+    aiArt: {
+      title: 'AI Art Work',
+      subtitle: 'Instagram Reels',
+      description: 'Explore a curated showcase of AI-generated art, motion reels, and cinematic visual stories.',
+      viewAll: 'Visit Instagram Profile'
+    },
     youtube: {
       title: 'YouTube Videos',
       subtitle: 'My Channel',
@@ -74,6 +80,7 @@ export const translations = {
       experience: "My experience. A decade of delivering excellence across global brands and creative agencies.",
       education: "My education. My academic background and qualifications.",
       portfolio: "My portfolio. Here is a showcase of my recent design projects and brand identity creations.",
+      aiArt: "AI Art Work. Explore my curated showcase of AI-generated reels, motion art, and cinematic visual stories crafted using advanced generative AI.",
       youtube: "My YouTube channel. Watch my latest videos and tutorials on graphic design and AI."
     }
   },
@@ -134,6 +141,12 @@ export const translations = {
       description: 'Ein Schaufenster meiner aktuellen Designprojekte und Markenidentitätskreationen.',
       viewAll: 'Vollständiges Behance-Portfolio ansehen'
     },
+    aiArt: {
+      title: 'KI-Kunstwerke',
+      subtitle: 'Instagram Reels',
+      description: 'Eine kuratierte Sammlung von KI-generierter Kunst, Motion Reels und filmischen visuellen Geschichten.',
+      viewAll: 'Instagram-Profil besuchen'
+    },
     youtube: {
       title: 'YouTube Videos',
       subtitle: 'Mein Kanal',
@@ -150,6 +163,7 @@ export const translations = {
       experience: "Meine Erfahrung. Ein Jahrzehnt der Exzellenz bei globalen Marken und Kreativagenturen.",
       education: "Meine Bildung. Mein akademischer Hintergrund und Qualifikationen.",
       portfolio: "Mein Portfolio. Hier ist ein Schaufenster meiner aktuellen Designprojekte und Markenidentitätskreationen.",
+      aiArt: "KI-Kunstwerke. Entdecken Sie meine kuratierte Sammlung von KI-generierter Kunst, Motion Reels und filmischen visuellen Geschichten.",
       youtube: "Mein YouTube-Kanal. Sehen Sie sich meine neuesten Videos und Tutorials zu Grafikdesign und KI an."
     }
   }
