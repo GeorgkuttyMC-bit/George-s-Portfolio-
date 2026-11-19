@@ -39,9 +39,14 @@ export const translations = {
     },
     experience: {
       title: 'Experience',
-      subtitle: 'Professional Timeline',
-      description: 'A decade of delivering excellence across global brands and creative agencies.',
-      present: 'Present'
+      subtitle: 'Problem Solving & Craft',
+      description: 'Not only what was created across global brands and agencies—but how each challenge was approached, why key design decisions were made, and the impact delivered.',
+      present: 'Present',
+      challengeLabel: 'The Challenge',
+      approachLabel: 'How I Approached It',
+      decisionsLabel: 'Why These Design Decisions',
+      outcomeLabel: 'What Was Created & Impact',
+      deliverablesLabel: 'Created Deliverables'
     },
     education: {
       title: 'Education',
@@ -50,7 +55,10 @@ export const translations = {
     certifications: {
       title: 'Certifications',
       subtitle: 'Continuous Learning',
-      description: 'Staying at the forefront of technology with specialized certifications in AI, AR, and Design.'
+      description: 'Staying at the forefront of technology with specialized certifications in AI, AR, and Design—and applying each credential directly to creative problem-solving.',
+      workImpactLabel: 'How It Helps in My Work',
+      viewCertificate: 'View Certificate',
+      credentialLabel: 'Verified Credential'
     },
     portfolio: {
       title: 'Selected Works',
@@ -122,9 +130,14 @@ export const translations = {
     },
     experience: {
       title: 'Erfahrung',
-      subtitle: 'Beruflicher Werdegang',
-      description: 'Ein Jahrzehnt der Exzellenz bei globalen Marken und Kreativagenturen.',
-      present: 'Heute'
+      subtitle: 'Problemlösung & Designentscheidungen',
+      description: 'Nicht nur was für globale Marken und Agenturen entstanden ist – sondern wie jede Herausforderung gelöst wurde, warum bestimmte Designentscheidungen getroffen wurden und welche Wirkung erzielt wurde.',
+      present: 'Heute',
+      challengeLabel: 'Die Herausforderung',
+      approachLabel: 'Mein Lösungsansatz',
+      decisionsLabel: 'Warum diese Designentscheidungen',
+      outcomeLabel: 'Ergebnis & Wirkung',
+      deliverablesLabel: 'Erstellte Ergebnisse'
     },
     education: {
       title: 'Bildung',
@@ -133,7 +146,10 @@ export const translations = {
     certifications: {
       title: 'Zertifizierungen',
       subtitle: 'Kontinuierliches Lernen',
-      description: 'Dank spezialisierter Zertifizierungen in KI, AR und Design an der Spitze der Technologie.'
+      description: 'Dank spezialisierter Zertifizierungen in KI, AR und Design an der Spitze der Technologie – mit direktem Nutzen für jedes kreative Projekt.',
+      workImpactLabel: 'Nutzen für meine Designarbeit',
+      viewCertificate: 'Zertifikat ansehen',
+      credentialLabel: 'Verifizierter Nachweis'
     },
     portfolio: {
       title: 'Ausgewählte Werke',

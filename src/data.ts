@@ -12,25 +12,38 @@ export const personalInfo = {
   about: "Senior graphic design specialist with more than 10 years of experience in managing graphic design projects from inception to execution. Certified in Adobe AI Software like Adobe Firefly & Adobe Aero (Augmented Reality). Extensive experience in managing other designers and teams, with a deep understanding of Adobe Creative Suite, Infographic Design, and Generative AI workflows.",
 };
 
-export const experiences = [
+export interface ExperienceItem {
+  id: number;
+  role: string;
+  company: string;
+  location: string;
+  date: string;
+  summary: string;
+  challenge: string;
+  approach: string;
+  designDecisions: string;
+  outcome: string;
+  deliverables: string[];
+}
+
+export const experiences: ExperienceItem[] = [
   {
     id: 1,
     role: "Senior Analyst 1 (Graphic Designer)",
     company: "HUBBELL INCORPORATED",
     location: "Kochi, India",
     date: "18/10/2021 – Present",
-    description: [
-      "Oversee all design projects, from conception to delivery",
-      "Design original pieces, including illustrations and infographics",
-      "Review junior designers' work to ensure high quality",
-      "Refine images, fonts and layouts using graphic design software",
-      "Apply typography techniques",
-      "Generate ideas to portray concepts and advertise products/services",
-      "Increase user friendliness in digital products",
-      "Maintain brand consistency throughout all our marketing projects",
-      "Liaise with marketing and design teams to ensure deadlines are met",
-      "Stay up-to-date with industry developments and tools"
-    ],
+    summary: "Translating complex industrial and electrical product portfolios into unified global visual systems, photorealistic product storytelling, and scalable digital experiences.",
+    challenge: "Global marketing teams needed to communicate a vast, highly technical industrial product portfolio to diverse audiences while maintaining strict brand consistency, hitting overlapping campaign deadlines, and elevating the output quality of junior designers.",
+    approach: "Partnered early with product managers to distill engineering specifications into clear visual briefs, organized daily production workflows in Jira for transparent pacing, and introduced iterative peer reviews with junior designers to catch usability and layout issues before final delivery.",
+    designDecisions: "Chose photorealistic and animated product visualizations paired with modular infographics instead of dense technical sheets so non-specialist buyers could grasp product value at a glance. Standardized typographic hierarchy, grid proportions, and AI-assisted image refinement to eliminate visual drift across regions and improve digital product friendliness.",
+    outcome: "Delivered cohesive global marketing campaigns, photorealistic renders, digital product visuals, and monthly newsletters—strengthening brand consistency across international teams while mentoring junior designers to work more autonomously.",
+    deliverables: [
+      "Photorealistic & Animated Product Renders",
+      "Technical Infographics & Illustrations",
+      "Global Brand & Typography Systems",
+      "Monthly Marketing Newsletters"
+    ]
   },
   {
     id: 2,
@@ -38,16 +51,17 @@ export const experiences = [
     company: "SPRINKLR",
     location: "Bangalore, India",
     date: "15/03/2021 – 14/10/2021",
-    description: [
-      "Taking an infographic story document and mocking up sketches or wireframes for the infographic's layout & visuals.",
-      "Bringing those sketches or wireframes to life, using Adobe Illustrator and your own artistic skills to produce a finished infographic.",
-      "Visualizing data in innovative ways, teasing out the narrative that effectively tells the story and using Illustrator, PowerPoint and other software to communicate that story.",
-      "Designing your own artistic and content creation workflow; looking for plug-ins, scripts, and software add-ons that can simplify and enhance the graphic design process.",
-      "Brainstorming new ideas and concepts for clients.",
-      "Presenting the creative designs to clients.",
-      "Support strategy development for in-person and virtual events and coordinate with meeting planners to implement event logistics",
-      "Communicate directly with clients and external partners to implement strategies and tactics"
-    ],
+    summary: "Turning dense enterprise SaaS data and strategic narratives into compelling visual stories, client-ready infographics, and event experiences.",
+    challenge: "Strategic planning, sales, and client teams frequently worked with text-heavy story documents and complex enterprise metrics that failed to hold executive attention during pitches and fast-paced virtual or in-person events.",
+    approach: "Started every brief by breaking down the narrative arc into quick structural sketches and wireframes to validate story flow before committing to vector execution. Engineered a faster personal workflow using custom Illustrator plug-ins, scripts, and add-ons to eliminate repetitive production bottlenecks.",
+    designDecisions: "Prioritized progressive data hierarchy and custom vector metaphors over generic charts so executives could scan key insights within seconds. Designed modular visual assets that scaled effortlessly from standalone Adobe Illustrator infographics into live PowerPoint pitch decks and event collateral.",
+    outcome: "Presented persuasive creative concepts directly to enterprise clients and external partners, accelerating executive comprehension and supporting strategic storytelling across major virtual and live events.",
+    deliverables: [
+      "Executive Storyboard Wireframes",
+      "Data-Driven Vector Infographics",
+      "Custom Workflow Scripts & Templates",
+      "Client Pitch & Event Visual Systems"
+    ]
   },
   {
     id: 3,
@@ -55,16 +69,17 @@ export const experiences = [
     company: "PROVISE CONSULTING",
     location: "Bangalore, India",
     date: "05/12/2018 – 15/03/2021",
-    description: [
-      "Overseeing all design elements, from the conception to final delivery",
-      "Reviewing the work of junior designers to give guidance and feedback",
-      "Having hands-on experience with Adobe Creative Suite and other design software",
-      "Using their strong eye for aesthetics and visual details to ensure a quality final product",
-      "Listening to design needs, coming up with ideas and communicating them to clients and other members of the team",
-      "Delegating design tasks and providing support for junior level design team members",
-      "Maintaining high standards of quality and making sure only the best work is released to the employer or client",
-      "Collaborating across the organization to drive up standards of digital creativity"
-    ],
+    summary: "Leading end-to-end creative direction from ambiguous client discovery to polished multi-channel delivery while raising studio design standards.",
+    challenge: "Consulting clients often brought high-level business problems without a clear visual direction, while a multi-designer team needed consistent creative standards and structured task delegation to keep quality high across concurrent projects.",
+    approach: "Facilitated active listening and discovery sessions with clients to uncover the true communication goal behind each request, translated insights into clear concept boards, and delegated tasks strategically by pairing hands-on Adobe Creative Suite craft with regular feedback for junior designers.",
+    designDecisions: "Anchored every aesthetic choice in clarity, audience relevance, and brand longevity rather than short-lived decorative trends—using disciplined whitespace, crisp typographic contrast, and refined visual details so every final deliverable looked cohesive and authoritative.",
+    outcome: "Established higher digital creativity standards across the organization, kept client-facing releases consistently polished, and mentored junior designers into confident, quality-focused contributors.",
+    deliverables: [
+      "End-to-End Brand & Campaign Assets",
+      "Client Concept Proposals & Moodboards",
+      "Multi-Channel Digital Collateral",
+      "Team Design QA & Creative Direction"
+    ]
   },
   {
     id: 4,
@@ -72,13 +87,16 @@ export const experiences = [
     company: "WILLIAMS LEA",
     location: "Kochi, India",
     date: "06/06/2016 – 31/01/2018",
-    description: [
-      "Design and creation of incredible Keynote and PowerPoint templates for pitch presentations; rich in detail, animation, and other high-level design elements",
-      "Partner with new business and communications teams to develop design concepts for global, regional and local pitches and programs",
-      "Concept and create print and digital collateral to for global, regional and local pitches and programs",
-      "Concept and creation of strategic experiential elements for global, regional and local pitches and programs",
-      "Manage & execute multiple projects at once, efficiently meeting deadlines",
-      "Act as an inspiration & mentor to junior designers"
+    summary: "Architecting high-stakes global pitch presentations, custom motion templates, and integrated print-digital collateral under tight bid deadlines.",
+    challenge: "Global, regional, and local new-business pitches demanded high-impact Keynote and PowerPoint decks paired with synchronized print and experiential collateral—often under intense, simultaneous bid deadlines where generic slides could cost competitive differentiation.",
+    approach: "Embedded directly with new business and communications leads to align visual design with win themes early, managed parallel production streams across slideware, print, and experiential touchpoints, and coached junior specialists on reusable master structures.",
+    designDecisions: "Built custom PowerPoint and Keynote templates with purposeful, story-paced animations rather than flashy transitions—directing decision-makers' attention to key value propositions step-by-step while keeping master slides simple enough for bid teams to edit rapidly.",
+    outcome: "Delivered flagship pitch templates and multi-format experiential collateral across global programs on schedule, elevating team velocity and serving as a creative mentor to junior designers.",
+    deliverables: [
+      "Animated Keynote & PowerPoint Pitch Templates",
+      "Global Bid Print & Digital Collateral",
+      "Experiential Pitch Assets",
+      "Junior Designer Mentorship"
     ],
   },
   {
@@ -87,14 +105,17 @@ export const experiences = [
     company: "WILLIAMS LEA",
     location: "Kochi, India",
     date: "13/05/2013 – 09/10/2015",
-    description: [
-      "Utilize graphic design tools and software to develop create custom PowerPoint and Keynote presentations, templates and content",
-      "Participates in general space planning for products, based on store product capacity and product assortments",
-      "Produce high-quality work in a fast-paced environment",
-      "Manage multiple projects simultaneously while attending to deadlines",
-      "Create executive presentations that visually communicate a compelling story",
-      "Assess and evaluate existing presentations and implement and recommend improvements"
-    ],
+    summary: "Reimagining cluttered legacy decks into clear executive narratives and structured retail space-planning visuals in a high-velocity studio.",
+    challenge: "Legacy corporate presentations suffered from dense walls of text, inconsistent layouts, and unclear data storytelling, while retail space-planning briefs required organizing complex product assortments against strict store capacity limits under tight turnarounds.",
+    approach: "Systematically audited existing presentations to pinpoint where visual hierarchy broke down, triaged multiple concurrent projects by deadline and complexity, and collaborated on space-planning layouts grounded in real store capacity and assortment data.",
+    designDecisions: "Replaced crowded bullet slides with structured visual grids, concise callouts, and consistent color/type hierarchy so executives could absorb the narrative immediately—and applied the same modular grid logic to retail space planning for rapid assortment comparison.",
+    outcome: "Transformed underperforming legacy decks into persuasive executive presentations and accurate space-planning layouts, consistently meeting fast-paced deadlines and earning promotion to Senior Documentation Specialist.",
+    deliverables: [
+      "Executive Presentation Redesigns",
+      "Custom PowerPoint & Keynote Templates",
+      "Presentation UX Audits & Upgrades",
+      "Retail Product Space-Planning Layouts"
+    ]
   },
 ];
 
@@ -181,17 +202,74 @@ export const education = [
   }
 ];
 
-export const certifications = [
-  { id: "7452368765905969152", title: "AI and Career Empowerment" },
-  { id: "7402581772179337216", title: "Methods of AI I – Intelligent Agents" },
-  { id: "7363089206518190080", title: "Introduction to AI and Entrepreneurship" },
-  { id: "7297824975061757953", title: "AI Essentials: A Comprehensive Introduction" },
-  { id: "7252220348362825728", title: "Robotics and AI" },
-  { id: "7201605214569709569", title: "Introduction to Generative AI Studio" },
-  { id: "7183433888868827136", title: "Generative AI: The Evolution of Thoughtful Online Search" },
-  { id: "7168183042644099074", title: "Augment Reality in the Classroom" },
-  { id: "7163038683367915520", title: "Generative AI in the Classroom" },
-  { id: "6845641594125848576", title: "Introduction to Graphic Design - Dimension" }
+export interface CertificateItem {
+  id: string;
+  title: string;
+  category: string;
+  workImpact: string;
+}
+
+export const certifications: CertificateItem[] = [
+  {
+    id: "7452368765905969152",
+    title: "AI and Career Empowerment",
+    category: "AI Strategy & Leadership",
+    workImpact: "Guides how I integrate generative AI into creative team workflows, mentor junior designers on AI literacy, and align modern AI capabilities with long-term brand goals without sacrificing human craft."
+  },
+  {
+    id: "7402581772179337216",
+    title: "Methods of AI I – Intelligent Agents",
+    category: "Workflow Automation",
+    workImpact: "Helps me structure multi-step, agentic creative pipelines—automating repetitive asset variations and research synthesis so more time goes into high-value visual strategy and art direction."
+  },
+  {
+    id: "7363089206518190080",
+    title: "Introduction to AI and Entrepreneurship",
+    category: "Product & Client Value",
+    workImpact: "Sharpens my ability to frame design decisions around business impact—connecting AI-enhanced creative solutions directly to client ROI, faster turnaround, and scalable digital products."
+  },
+  {
+    id: "7297824975061757953",
+    title: "AI Essentials: A Comprehensive Introduction",
+    category: "Core AI Foundations",
+    workImpact: "Provides a solid technical foundation in how AI models behave, enabling me to select the right generative tool for each brief, troubleshoot visual artifacts, and communicate clearly with stakeholders."
+  },
+  {
+    id: "7252220348362825728",
+    title: "Robotics and AI",
+    category: "Industrial & Tech Systems",
+    workImpact: "Deepens my understanding of automation, sensors, and intelligent hardware—helping me translate complex industrial and electrical product ecosystems into accurate, accessible marketing visuals."
+  },
+  {
+    id: "7201605214569709569",
+    title: "Introduction to Generative AI Studio",
+    category: "Prompt & Studio Craft",
+    workImpact: "Equips me to build repeatable prompt structures and fine-tuned studio workflows for producing consistent, on-brand concept art, illustrations, and AI-powered web application experiences."
+  },
+  {
+    id: "7183433888868827136",
+    title: "Generative AI: The Evolution of Thoughtful Online Search",
+    category: "Research & Discovery",
+    workImpact: "Accelerates early-stage creative discovery—allowing me to gather industry benchmarks, visual references, and domain knowledge rapidly while critically verifying accuracy before designing."
+  },
+  {
+    id: "7168183042644099074",
+    title: "Augment Reality in the Classroom",
+    category: "Interactive AR Design",
+    workImpact: "Strengthens how I architect interactive 3D and Augmented Reality prototypes in Adobe Aero so complex spatial concepts feel intuitive, tactile, and engaging for first-time viewers."
+  },
+  {
+    id: "7163038683367915520",
+    title: "Generative AI in the Classroom",
+    category: "Visual Learning & UX",
+    workImpact: "Improves how I design educational apps, language-learning tools, and step-by-step infographics—using AI-assisted visual clarity to make unfamiliar concepts effortless to learn."
+  },
+  {
+    id: "6845641594125848576",
+    title: "Introduction to Graphic Design - Dimension",
+    category: "3D Product Visualization",
+    workImpact: "Directly powers my photorealistic 3D product staging, lighting, and material renders in Adobe Dimension—turning flat brand graphics into lifelike product scenes for campaigns and launches."
+  }
 ];
 
 export const aiTools = [
