@@ -81,6 +81,11 @@ export const translations = {
     footer: {
       rights: 'All rights reserved.'
     },
+    pdf: {
+      download: 'Download as PDF',
+      generating: 'Creating PDF...',
+      downloaded: 'PDF Downloaded'
+    },
     voiceover: {
       intro: "Welcome to my interactive portfolio. I am Georgekutty M C, a Senior Graphic Designer. I transform ideas into visually stunning realities with over 10 years of expertise, supercharged by Generative AI and Augmented Reality.",
       about: "About me. I am a highly creative and multitalented Senior Graphic Designer with more than 10 years of experience in managing graphic design projects from inception to execution.",
@@ -171,6 +176,11 @@ export const translations = {
     },
     footer: {
       rights: 'Alle Rechte vorbehalten.'
+    },
+    pdf: {
+      download: 'Als PDF herunterladen',
+      generating: 'PDF wird erstellt...',
+      downloaded: 'PDF heruntergeladen'
     },
     voiceover: {
       intro: "Willkommen in meinem interaktiven Portfolio. Ich bin Georgekutty M C, ein Senior Grafikdesigner. Ich verwandle Ideen in visuell atemberaubende Realitäten mit über 10 Jahren Erfahrung, verstärkt durch Generative KI und Augmented Reality.",

@@ -3,58 +3,7 @@ import { motion } from "motion/react";
 import { ExternalLink, Code, Layers } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
 import SectionVoiceover from "./SectionVoiceover";
-
-const webApps = [
-  {
-    id: 1,
-    title: "AI Career & Learning Advisor",
-    url: "https://ai-learning-advisor-1whv.vercel.app/",
-    description: "An AI-powered career and learning advisor that provides personalized guidance, skill roadmaps, and career development insights.",
-    tech: ["React", "AI Integration", "Vercel"]
-  },
-  {
-    id: 2,
-    title: "Bible Solutions",
-    url: "https://biblesolutions.vercel.app/",
-    description: "An AI-powered application providing solutions and insights from the Bible. Features intuitive search and contextual understanding.",
-    tech: ["React", "AI Integration", "Vercel"]
-  },
-  {
-    id: 3,
-    title: "Vaydyan",
-    url: "https://vaydyan.vercel.app/",
-    description: "An AI-driven traditional medicine platform, providing insights and knowledge in Ayurveda and holistic healing.",
-    tech: ["React", "AI Integration", "Vercel"]
-  },
-  {
-    id: 4,
-    title: "AusBuilding",
-    url: "https://ausbuliding.vercel.app/",
-    description: "An AI-enhanced platform tailored for the Australian building and construction industry, streamlining project management.",
-    tech: ["React", "AI Integration", "Vercel"]
-  },
-  {
-    id: 5,
-    title: "Aksharamala",
-    url: "https://aksharamala.vercel.app/",
-    description: "An interactive language learning tool for mastering Malayalam alphabets with personalized AI assistance.",
-    tech: ["React", "AI Integration", "Vercel"]
-  },
-  {
-    id: 6,
-    title: "Kids English Learning",
-    url: "https://kids-english-learning-by-george.vercel.app/",
-    description: "A fun, engaging, and AI-powered English learning platform designed specifically for children to improve vocabulary and grammar.",
-    tech: ["React", "AI Integration", "Vercel"]
-  },
-  {
-    id: 7,
-    title: "German Learning Platform",
-    url: "https://georges-germen-learning-platform.vercel.app/",
-    description: "A comprehensive platform for learning the German language powered by AI, offering interactive lessons and translation tools.",
-    tech: ["React", "AI Integration", "Vercel"]
-  }
-];
+import { webApps } from "../data";
 
 export default function AIPoweredWebApps() {
   const { t } = useLanguage();
