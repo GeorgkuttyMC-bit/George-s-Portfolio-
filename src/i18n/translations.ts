@@ -86,6 +86,20 @@ export const translations = {
       generating: 'Creating PDF...',
       downloaded: 'PDF Downloaded'
     },
+    vr: {
+      dragHint: 'Drag to orbit · Click a planet',
+      stereoActive: 'Stereoscopic VR Split-Screen',
+      allOrbits: 'All Orbits',
+      viewStory: 'Case Study',
+      hideControls: 'Hide Controls',
+      showControls: 'Show Controls',
+      play: 'Resume Orbits',
+      pause: 'Pause Orbits',
+      resetView: 'Reset Camera',
+      stereoToggle: 'Toggle VR Stereo Split-Screen',
+      fullscreen: 'Immersive Fullscreen',
+      exitFullscreen: 'Exit Fullscreen'
+    },
     voiceover: {
       intro: "Welcome to my interactive portfolio. I am Georgekutty M C, a Senior Graphic Designer. I transform ideas into visually stunning realities with over 10 years of expertise, supercharged by Generative AI and Augmented Reality.",
       about: "About me. I am a highly creative and multitalented Senior Graphic Designer with more than 10 years of experience in managing graphic design projects from inception to execution.",
@@ -181,6 +195,20 @@ export const translations = {
       download: 'Als PDF herunterladen',
       generating: 'PDF wird erstellt...',
       downloaded: 'PDF heruntergeladen'
+    },
+    vr: {
+      dragHint: 'Ziehen zum Drehen · Planet wählen',
+      stereoActive: 'Stereoskopischer VR-Splitscreen',
+      allOrbits: 'Alle Umlaufbahnen',
+      viewStory: 'Fallstudie',
+      hideControls: 'Steuerung ausblenden',
+      showControls: 'Steuerung einblenden',
+      play: 'Umlauf fortsetzen',
+      pause: 'Umlauf pausieren',
+      resetView: 'Kamera zurücksetzen',
+      stereoToggle: 'VR-Stereo-Splitscreen umschalten',
+      fullscreen: 'Vollbildmodus',
+      exitFullscreen: 'Vollbild beenden'
     },
     voiceover: {
       intro: "Willkommen in meinem interaktiven Portfolio. Ich bin Georgekutty M C, ein Senior Grafikdesigner. Ich verwandle Ideen in visuell atemberaubende Realitäten mit über 10 Jahren Erfahrung, verstärkt durch Generative KI und Augmented Reality.",

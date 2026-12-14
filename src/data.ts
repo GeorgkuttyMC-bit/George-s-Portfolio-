@@ -272,63 +272,167 @@ export const certifications: CertificateItem[] = [
   }
 ];
 
+export interface WebAppStudentScenario {
+  heading: string;
+  problem: string;
+  howToSolve: string;
+  solution: string;
+}
+
 export interface WebAppItem {
   id: number;
   title: string;
   url: string;
   description: string;
   tech: string[];
+  howToUse?: string[];
+  studentScenario?: WebAppStudentScenario;
 }
 
 export const webApps: WebAppItem[] = [
   {
+    id: 0,
+    title: "Lesewerk — Trilingual AI Educational Analyzer",
+    url: "https://medico-learningweb.vercel.app/",
+    description: "A trilingual (German · English · Malayalam) AI study platform that transforms German worksheets, PDFs, photos, pasted notes, and web articles into structured study cards, key vocabulary, comprehension Q&A, spoken German/English voice-over explanations, interactive quizzes, 3-part exam papers, and exportable 16:9 presentation slides.",
+    howToUse: [
+      "Upload German worksheet photos or PDFs (combine multiple sheets or analyze separately), paste a German web article URL, or enter a German study passage directly.",
+      "Choose your study outputs—Trilingual Study Cards & Q&A (German, English & Malayalam), Interactive Quizzes, a 3-Part Exam Question Paper with marking scheme, 16:9 Presentation Slides (PPTX/PDF), and optional German/English voice-over audio.",
+      "Practice reading German with translations hidden first, tap to reveal English and Malayalam explanations, listen to spoken audio for pronunciation, test yourself with quizzes, and export slides or study notes in one click."
+    ],
+    studentScenario: {
+      heading: "Real-Life Student Scenario: Mastering Dense German Medical & Study Handouts",
+      problem: "An international medical or nursing student preparing for courses or exams in Germany receives multi-page German-only lecture PDFs and clinical worksheets packed with unfamiliar terminology. Manually looking up words line by line takes hours, leaves doubts about pronunciation and context, and provides no way to test exam readiness.",
+      howToSolve: "The student uploads the German PDF or snaps a photo of the printed worksheet in Lesewerk, selects Trilingual Study Cards, Voice-Over Audio, Interactive Quizzes, and Exam Question Paper, and runs the analyzer. They read each German card first with translations hidden, reveal English and Malayalam explanations only where needed, listen to German audio narration to practice pronunciation, and complete the generated MCQs and mock exam.",
+      solution: "Within minutes, an intimidating German-only handout turns into a complete, guided self-study kit—clear trilingual concept cards, domain vocabulary, spoken audio comprehension, self-graded recall quizzes, a structured exam paper with a model answer key, and downloadable PPTX/PDF revision slides so the student learns faster and walks into exams with confidence."
+    },
+    tech: ["React", "Generative AI", "Trilingual DE·EN·ML", "PDF & PPTX Export", "Voice-Over Audio", "Vercel"]
+  },
+  {
     id: 1,
-    title: "AI Career & Learning Advisor",
+    title: "AI Career & Learning Advisor — Profession-Based AI Navigator",
     url: "https://ai-learning-advisor-1whv.vercel.app/",
-    description: "An AI-powered career and learning advisor that provides personalized guidance, skill roadmaps, and career development insights.",
-    tech: ["React", "AI Integration", "Vercel"]
+    description: "An AI learning navigator that builds personalized AI skill roadmaps, curates free verified certificate courses, and recommends practical AI tools tailored to your profession and current experience level.",
+    howToUse: [
+      "Select your target profession or academic field along with your current skill level (beginner, intermediate, or advanced).",
+      "Generate a customized AI learning roadmap featuring step-by-step skill milestones, curated profession-specific AI tools, and free verified certificate courses.",
+      "Follow the recommended learning path module by module, enroll in the verified free courses, and apply the suggested AI tools directly to real projects."
+    ],
+    studentScenario: {
+      heading: "Real-Life Student Scenario: Bridging the Gap Between Graduation & an AI-Ready Career",
+      problem: "A final-year university student or career switcher wants to add practical AI skills to their resume, but feels overwhelmed by thousands of generic tutorials, expensive paid bootcamps, and uncertainty about which AI tools actually matter in their specific profession.",
+      howToSolve: "The student opens the AI Career & Learning Advisor, selects their profession and beginner level, and instantly receives a focused roadmap listing only relevant AI tools and free verified certificate courses suited to their field.",
+      solution: "Instead of wasting weeks guessing what to learn, the student follows a clear, structured learning pathway, earns recognized free certificates, and graduates with job-relevant AI skills and a stronger portfolio."
+    },
+    tech: ["React", "Generative AI", "Career Roadmaps", "Verified Free Courses", "Vercel"]
   },
   {
     id: 2,
-    title: "Bible Solutions",
+    title: "Bible Solutions — Christian Journey, Story Bible & AI Issue Solver",
     url: "https://biblesolutions.vercel.app/",
-    description: "An AI-powered application providing solutions and insights from the Bible. Features intuitive search and contextual understanding.",
-    tech: ["React", "AI Integration", "Vercel"]
+    description: "An interactive, multilingual Christian guidance platform combining an accessible Story Bible, an AI-powered Issue Solver grounded in scripture, and a visual Biblical History Timeline.",
+    howToUse: [
+      "Choose your preferred language and navigate between the Story Bible, the AI Issue Solver, and the Biblical History Timeline.",
+      "Type a personal challenge, study question, or life topic into the AI Issue Solver to receive structured scriptural context, relevant passages, and reflective guidance.",
+      "Explore narratives in the Story Bible and trace events across eras using the History Timeline to deepen contextual understanding."
+    ],
+    studentScenario: {
+      heading: "Real-Life Student Scenario: Finding Clear Scriptural Context for Study & Personal Stress",
+      problem: "A theology student—or a young adult navigating exam anxiety, loneliness, or ethical questions—struggles to connect scattered Bible verses with historical timelines and practical everyday guidance across different languages.",
+      howToSolve: "They open Bible Solutions in their preferred language, enter their question into the AI Issue Solver for contextual passages, and cross-reference the related accounts in the Story Bible and History Timeline.",
+      solution: "Complex scripture and historical periods become immediately clear and relatable, giving the learner both accurate historical context for study and thoughtful, verse-grounded encouragement for daily life."
+    },
+    tech: ["React", "Generative AI", "Multilingual", "Story Bible & Timeline", "Vercel"]
   },
   {
     id: 3,
-    title: "Vaydyan",
+    title: "Vaydyan — Bilingual AI Ayurvedic Wellness & Charaka Samhita Guide",
     url: "https://vaydyan.vercel.app/",
-    description: "An AI-driven traditional medicine platform, providing insights and knowledge in Ayurveda and holistic healing.",
-    tech: ["React", "AI Integration", "Vercel"]
+    description: "A bilingual (English · Malayalam) AI Ayurvedic wellness and consultation platform offering personalized traditional remedy guidance alongside direct reference access to the classical Charaka Samhita text.",
+    howToUse: [
+      "Enter your name to start a personalized session and choose whether to read and interact in English or Malayalam.",
+      "Describe a wellness concern, lifestyle habit, or traditional herb question to receive structured Ayurvedic insights and natural remedy guidance.",
+      "Open the integrated Charaka Samhita reference book to explore foundational Ayurvedic principles and classical texts firsthand."
+    ],
+    studentScenario: {
+      heading: "Real-Life Student Scenario: Researching Classical Ayurveda in English & Malayalam",
+      problem: "A wellness student or health-conscious learner wants to understand traditional Ayurvedic concepts and home remedies rooted in classical literature, but struggles with dense Sanskrit-heavy texts and scattered, unverified online blogs.",
+      howToSolve: "The learner signs into Vaydyan, switches seamlessly between English and Malayalam explanations, asks specific wellness or ingredient questions, and checks classical references directly in the embedded Charaka Samhita reader.",
+      solution: "Traditional Ayurvedic wisdom becomes structured, bilingual, and easy to cross-reference—helping students and families explore holistic wellness concepts clearly while staying grounded in classical sources."
+    },
+    tech: ["React", "Generative AI", "Bilingual EN·ML", "Charaka Samhita Reader", "Vercel"]
   },
   {
     id: 4,
-    title: "AusBuilding",
+    title: "AusBuilding (Klinik Sucher) — Germany Ausbildung & Hospital Finder",
     url: "https://ausbuliding.vercel.app/",
-    description: "An AI-enhanced platform tailored for the Australian building and construction industry, streamlining project management.",
-    tech: ["React", "AI Integration", "Vercel"]
+    description: "A Germany-wide AI search platform built to help international students and healthcare trainees discover German Ausbildung (vocational training) placements across hospitals and institutions—complete with direct emails, LinkedIn employee links, and aggregated listings from Ausbildung.de and Arbeitsagentur.de.",
+    howToUse: [
+      "Search Germany-wide across healthcare and vocational fields (such as Nursing or Radiology) to filter hospitals, clinics, and training institutions.",
+      "Inspect each matched Hospital / Institution profile to view available Ausbildung opportunities, verified contact email addresses, and LinkedIn employee connections.",
+      "Jump directly to official Ausbildung.de and Arbeitsagentur.de listings or reach out to clinic recruiters using the organized contact details."
+    ],
+    studentScenario: {
+      heading: "Real-Life Student Scenario: Securing a Healthcare Ausbildung Placement in Germany",
+      problem: "An international student applying for a German healthcare or radiology Ausbildung spends weeks manually hunting through dozens of German-only job boards, struggling to find hospital HR emails, verify real institutions, or see who works there.",
+      howToSolve: "The applicant uses AusBuilding (Klinik Sucher) to run a Germany-wide search by specialty, reviews curated hospital listings alongside Ausbildung.de and Arbeitsagentur.de links, and gathers verified clinic email addresses and LinkedIn contacts in one dashboard.",
+      solution: "Weeks of fragmented searching shrink into a focused, actionable shortlist of German clinics and training openings—allowing the student to send targeted, professional Ausbildung applications faster and with far greater accuracy."
+    },
+    tech: ["React", "AI Search", "Germany Ausbildung", "Klinik & HR Directory", "Vercel"]
   },
   {
     id: 5,
-    title: "Aksharamala",
+    title: "Aksharamala — Interactive AI Malayalam Alphabet & Word Teacher",
     url: "https://aksharamala.vercel.app/",
-    description: "An interactive language learning tool for mastering Malayalam alphabets with personalized AI assistance.",
-    tech: ["React", "AI Integration", "Vercel"]
+    description: "An interactive Malayalam language learning app featuring an AI Malayalam Teacher and playful vocabulary games—including word matching and fill-in-the-blanks—to help learners master script recognition and everyday words.",
+    howToUse: [
+      "Start with the Malayalam alphabet and guided lessons led by the built-in AI Malayalam Teacher to learn letter shapes, sounds, and word formation.",
+      "Practice recognizing script by choosing the correct Malayalam word in interactive quizzes and playing word-matching or fill-in-the-blanks games.",
+      "Repeat short daily sessions to reinforce script fluency, expand vocabulary, and build confidence reading Malayalam naturally."
+    ],
+    studentScenario: {
+      heading: "Real-Life Student Scenario: Helping Diaspora Kids & Beginners Read Malayalam Script",
+      problem: "Children growing up abroad and adult beginners often understand spoken Malayalam at home, yet struggle to read or write its intricate rounded script because traditional textbook drills feel slow and intimidating.",
+      howToSolve: "The learner practices 10 minutes a day in Aksharamala—asking the AI Malayalam Teacher for guidance on tricky letters and reinforcing recognition through fast-paced matching and fill-in-the-blanks word games.",
+      solution: "Memorizing Malayalam letters turns into an engaging daily habit, enabling beginners and young students to recognize characters, match everyday words accurately, and reconnect with reading Malayalam independently."
+    },
+    tech: ["React", "AI Malayalam Teacher", "Interactive Word Games", "Script Learning", "Vercel"]
   },
   {
     id: 6,
-    title: "Kids English Learning",
+    title: "Kids English Learning — Audio Flashcards & Pronunciation Games",
     url: "https://kids-english-learning-by-george.vercel.app/",
-    description: "A fun, engaging, and AI-powered English learning platform designed specifically for children to improve vocabulary and grammar.",
-    tech: ["React", "AI Integration", "Vercel"]
+    description: "A safe, child-friendly English learning game built around progressive difficulty levels, tap-to-hear audio flashcards, alphabet sound practice, and interactive matching exercises that build vocabulary and clear pronunciation.",
+    howToUse: [
+      "Pick a level suited to the child's age and comfort—from the Alphabet to foundational everyday vocabulary.",
+      "Tap any flashcard to hear clear spoken pronunciation, listen closely, and use 'Show Answer' to check understanding at their own pace.",
+      "Switch to interactive matching games to reinforce word-to-sound recall in a calm, distraction-free environment."
+    ],
+    studentScenario: {
+      heading: "Real-Life Student Scenario: Building Early English Vocabulary & Pronunciation at Home",
+      problem: "Young learners from non-English-speaking households often hesitate to pronounce new English words aloud, while parents worry about ad-filled mobile apps or confusing interfaces that kids cannot navigate alone.",
+      howToSolve: "A child picks a beginner level in Kids English Learning, taps each alphabet and vocabulary card to hear the exact spoken sound, repeats the word aloud, and tests themselves with matching games.",
+      solution: "Children gain steady confidence speaking and recognizing English words independently in a safe, playful interface—building strong early vocabulary and clearer pronunciation without screen clutter."
+    },
+    tech: ["React", "Audio Pronunciation", "Interactive Flashcards", "Child-Safe UX", "Vercel"]
   },
   {
     id: 7,
-    title: "German Learning Platform",
+    title: "German Learning Platform — Step-by-Step AI German Curriculum",
     url: "https://georges-germen-learning-platform.vercel.app/",
-    description: "A comprehensive platform for learning the German language powered by AI, offering interactive lessons and translation tools.",
-    tech: ["React", "AI Integration", "Vercel"]
+    description: "A structured, step-by-step AI German curriculum covering essentials—from umlauts and pronunciation to noun genders (der, die, das), capitalization, and sentence building—plus on-demand AI lessons for any topic you choose.",
+    howToUse: [
+      "Follow the guided Step-by-Step German curriculum in order to master foundational grammar like umlauts, counting, noun genders (der/die/das), and example words.",
+      "Pick a suggested topic or type any real-world subject you need right now to have the AI craft a personalized German lesson on demand.",
+      "Review the generated explanations and practical example words to lock in grammar patterns before advancing to the next topic."
+    ],
+    studentScenario: {
+      heading: "Real-Life Student Scenario: Cracking German Grammar Essentials Before Moving Abroad",
+      problem: "A student preparing for A1/A2 German exams or relocating to Germany gets stuck on core stumbling blocks—like remembering masculine (der), feminine (die), and neuter (das) articles, umlaut pronunciation, and sentence structure—because generic apps only drill isolated phrases without clear explanations.",
+      howToSolve: "The learner works through the Step-by-Step German Curriculum to understand the rules behind umlauts and noun genders, then requests personalized AI lessons on specific weak spots like workplace introductions or medical appointments.",
+      solution: "Confusing German grammar rules click into place with clear examples and tailored practice, helping beginners build a rock-solid foundation and speak with much greater accuracy from day one."
+    },
+    tech: ["React", "Generative AI", "Step-by-Step Curriculum", "Personalized German Lessons", "Vercel"]
   }
 ];
 

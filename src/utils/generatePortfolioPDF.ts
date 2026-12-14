@@ -504,6 +504,52 @@ export function generatePortfolioPDF(language: Language): void {
     y += 4.5;
 
     drawWrappedText(app.description, marginX + 3, contentWidth - 3, 8.5, COLORS.body);
+
+    if (app.howToUse && app.howToUse.length > 0) {
+      y += 1.2;
+      ensureSpace(12);
+      doc.setFont("helvetica", "bold");
+      doc.setFontSize(8.2);
+      doc.setTextColor(...COLORS.heading);
+      doc.text(isGerman ? "So funktioniert die App:" : "How to Use:", marginX + 3, y);
+      y += 3.8;
+      app.howToUse.forEach((step, sIdx) => {
+        drawWrappedText(`${sIdx + 1}. ${step}`, marginX + 5, contentWidth - 5, 8.2, COLORS.body);
+      });
+    }
+
+    if (app.studentScenario) {
+      y += 1.5;
+      ensureSpace(14);
+      doc.setFont("helvetica", "bold");
+      doc.setFontSize(8.2);
+      doc.setTextColor(...COLORS.heading);
+      doc.text(sanitizeText(app.studentScenario.heading), marginX + 3, y);
+      y += 3.8;
+      drawWrappedText(
+        `Problem: ${app.studentScenario.problem}`,
+        marginX + 5,
+        contentWidth - 5,
+        8.2,
+        COLORS.body
+      );
+      drawWrappedText(
+        `How to Solve Using the App: ${app.studentScenario.howToSolve}`,
+        marginX + 5,
+        contentWidth - 5,
+        8.2,
+        COLORS.body
+      );
+      drawWrappedText(
+        `The Solution: ${app.studentScenario.solution}`,
+        marginX + 5,
+        contentWidth - 5,
+        8.2,
+        COLORS.body
+      );
+    }
+
+    y += 0.8;
     drawClickableLink(app.url, app.url, marginX + 3, y, 7.8, COLORS.muted);
     y += 5.5;
   });
