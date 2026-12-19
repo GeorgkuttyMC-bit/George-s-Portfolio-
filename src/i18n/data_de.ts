@@ -173,60 +173,70 @@ export const certifications_de: import("../data").CertificateItem[] = [
   {
     id: "7452368765905969152",
     title: "KI und Karriereförderung",
+    institution: "University of Maryland (Smith School of Business)",
     category: "KI-Strategie & Führung",
     workImpact: "Hilft mir dabei, generative KI sinnvoll in Kreativteams zu integrieren, Junior-Designer in KI-Kompetenz zu begleiten und moderne Workflows mit langfristigen Markenzielen zu verbinden."
   },
   {
     id: "7402581772179337216",
     title: "Methoden der KI I – Intelligente Agenten",
+    institution: "KI-Campus",
     category: "Workflow-Automatisierung",
     workImpact: "Unterstützt den Aufbau mehrstufiger kreativer Pipelines – wiederkehrende Asset-Varianten und Recherchen laufen effizienter ab, sodass mehr Raum für visuelle Strategie und Art Direction bleibt."
   },
   {
     id: "7363089206518190080",
     title: "Einführung in KI und Unternehmertum",
+    institution: "KI-Campus",
     category: "Produkt- & Kundenwert",
     workImpact: "Schärft meinen Blick für den geschäftlichen Nutzen von Design – ich verknüpfe KI-gestützte Gestaltungslösungen gezielt mit schnellerer Markteinführung und skalierbarem Mehrwert für Kunden."
   },
   {
     id: "7297824975061757953",
     title: "KI-Grundlagen: Eine umfassende Einführung",
+    institution: "appliedAI Institute for Europe",
     category: "KI-Basiswissen",
     workImpact: "Schafft ein fundiertes technisches Verständnis moderner KI-Modelle – so wähle ich für jedes Briefing das passende Tool, vermeide Bildartefakte und berate Stakeholder fundiert."
   },
   {
     id: "7252220348362825728",
     title: "Robotik und KI",
+    institution: "Great Learning Academy",
     category: "Industrie- & Tech-Systeme",
     workImpact: "Vertieft mein Verständnis für Automatisierung, Sensorik und intelligente Hardware – ideal, um komplexe technische und industrielle Produktportfolios visuell präzise darzustellen."
   },
   {
     id: "7201605214569709569",
     title: "Einführung in Generative AI Studio",
+    institution: "Simplilearn",
     category: "Prompt- & Studio-Praxis",
     workImpact: "Ermöglicht wiederholbare Prompt-Strukturen und abgestimmte Studio-Workflows für konsistente Markenillustrationen, Konzeptgrafiken und KI-gestützte Webanwendungen."
   },
   {
     id: "7183433888868827136",
     title: "Generative KI: Die Evolution der durchdachten Online-Suche",
+    institution: "LinkedIn Learning",
     category: "Recherche & Analyse",
     workImpact: "Beschleunigt die frühe Konzeptionsphase – Branchentrends, visuelle Referenzen und Fachwissen lassen sich schneller zusammentragen und vor dem Designprozess kritisch prüfen."
   },
   {
     id: "7168183042644099074",
     title: "Augmented Reality im Klassenzimmer",
+    institution: "Adobe",
     category: "Interaktives AR-Design",
     workImpact: "Stärkt die Konzeption interaktiver 3D- und Augmented-Reality-Prototypen in Adobe Aero, sodass räumliche Inhalte intuitiv, greifbar und sofort verständlich wirken."
   },
   {
     id: "7163038683367915520",
     title: "Generative KI im Klassenzimmer",
+    institution: "Adobe",
     category: "Visuelles Lernen & UX",
     workImpact: "Verbessert die Gestaltung von Lern-Apps, Sprachplattformen und erklärenden Infografiken – komplexe Themen werden mithilfe KI-gestützter visueller Klarheit leicht zugänglich."
   },
   {
     id: "6845641594125848576",
     title: "Einführung in Grafikdesign - Dimension",
+    institution: "LinkedIn Learning",
     category: "3D-Produktvisualisierung",
     workImpact: "Fließt direkt in fotorealistische 3D-Produktinszenierungen, Lichtführung und Materialrenderings in Adobe Dimension ein – aus flachen Grafiken werden überzeugende Kampagnenszenen."
   }

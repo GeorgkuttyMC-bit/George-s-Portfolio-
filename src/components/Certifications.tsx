@@ -78,7 +78,7 @@ export default function Certifications() {
                         {cert.title}
                       </p>
                       <p className="text-xs text-neutral-400">
-                        Georgekutty MC · {cert.category}
+                        {cert.institution} · {cert.category}
                       </p>
                     </div>
                     <div className="h-px w-full bg-gradient-to-r from-purple-500/40 via-white/10 to-transparent" />
@@ -111,10 +111,10 @@ export default function Certifications() {
                 <div className="pt-5 px-1 pb-1 flex-1 flex flex-col justify-between gap-4">
                   <div className="space-y-1.5">
                     <div className="flex items-center justify-between gap-2 text-xs text-purple-300/90">
-                      <span>{cert.category}</span>
+                      <span className="truncate">{cert.institution} · {cert.category}</span>
                       <SectionVoiceover
                         sectionId={`cert-${cert.id}`}
-                        text={`${cert.title}. ${t('certifications.workImpactLabel')}: ${cert.workImpact}`}
+                        text={`${cert.title} from ${cert.institution}. ${t('certifications.workImpactLabel')}: ${cert.workImpact}`}
                         size="sm"
                       />
                     </div>

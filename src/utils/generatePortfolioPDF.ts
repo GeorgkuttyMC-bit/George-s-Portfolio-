@@ -404,11 +404,11 @@ export function generatePortfolioPDF(language: Language): void {
     });
     y += titleLines.length * 4.2 + 0.4;
 
-    // Category
+    // Institution & Category
     doc.setFont("helvetica", "italic");
     doc.setFontSize(8);
     doc.setTextColor(...COLORS.muted);
-    doc.text(sanitizeText(cert.category), marginX + 3, y);
+    doc.text(sanitizeText(`${cert.institution}  ·  ${cert.category}`), marginX + 3, y);
     y += 3.8;
 
     // How it helps in work

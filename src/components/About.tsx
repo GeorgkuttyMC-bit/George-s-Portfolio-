@@ -30,7 +30,10 @@ export default function About() {
     }
   ];
 
-  const aboutText = t('voiceover.about') + ". " + highlights.map(h => h.title + ". " + h.description).join(" ");
+  const aboutText =
+    t('voiceover.about') +
+    " " +
+    highlights.map(h => h.title + ". " + h.description).join(" ");
 
   return (
     <section id="about" className="py-24 bg-neutral-950 relative">

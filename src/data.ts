@@ -9,7 +9,7 @@ export const personalInfo = {
   behance: "https://www.behance.net/Georgecreativelab",
   youtube: "https://youtube.com/@georgescreativestudio",
   instagram: "https://instagram.com/georgecreativestudio?psln=MWJjdmU0ZXVqMXZhdQ%3D%3D",
-  about: "Senior graphic design specialist with more than 10 years of experience in managing graphic design projects from inception to execution. Certified in Adobe AI Software like Adobe Firefly & Adobe Aero (Augmented Reality). Extensive experience in managing other designers and teams, with a deep understanding of Adobe Creative Suite, Infographic Design, and Generative AI workflows.",
+  about: "Senior graphic design specialist with more than 10 years of experience in managing graphic design projects from inception to execution. Certified in Adobe AI Software like Adobe Firefly & Adobe Aero (Augmented Reality), with 10 certifications in Generative AI, Intelligent Agents, AI Strategy, AR, and 3D Design from the University of Maryland (Smith School of Business), KI-Campus, appliedAI Institute for Europe, Great Learning Academy, Simplilearn, LinkedIn Learning, and Adobe. Extensive experience in managing other designers and teams, with a deep understanding of Adobe Creative Suite, Infographic Design, and Generative AI workflows.",
 };
 
 export interface ExperienceItem {
@@ -205,6 +205,7 @@ export const education = [
 export interface CertificateItem {
   id: string;
   title: string;
+  institution: string;
   category: string;
   workImpact: string;
 }
@@ -213,60 +214,70 @@ export const certifications: CertificateItem[] = [
   {
     id: "7452368765905969152",
     title: "AI and Career Empowerment",
+    institution: "University of Maryland (Smith School of Business)",
     category: "AI Strategy & Leadership",
     workImpact: "Guides how I integrate generative AI into creative team workflows, mentor junior designers on AI literacy, and align modern AI capabilities with long-term brand goals without sacrificing human craft."
   },
   {
     id: "7402581772179337216",
     title: "Methods of AI I – Intelligent Agents",
+    institution: "KI-Campus",
     category: "Workflow Automation",
     workImpact: "Helps me structure multi-step, agentic creative pipelines—automating repetitive asset variations and research synthesis so more time goes into high-value visual strategy and art direction."
   },
   {
     id: "7363089206518190080",
     title: "Introduction to AI and Entrepreneurship",
+    institution: "KI-Campus",
     category: "Product & Client Value",
     workImpact: "Sharpens my ability to frame design decisions around business impact—connecting AI-enhanced creative solutions directly to client ROI, faster turnaround, and scalable digital products."
   },
   {
     id: "7297824975061757953",
     title: "AI Essentials: A Comprehensive Introduction",
+    institution: "appliedAI Institute for Europe",
     category: "Core AI Foundations",
     workImpact: "Provides a solid technical foundation in how AI models behave, enabling me to select the right generative tool for each brief, troubleshoot visual artifacts, and communicate clearly with stakeholders."
   },
   {
     id: "7252220348362825728",
     title: "Robotics and AI",
+    institution: "Great Learning Academy",
     category: "Industrial & Tech Systems",
     workImpact: "Deepens my understanding of automation, sensors, and intelligent hardware—helping me translate complex industrial and electrical product ecosystems into accurate, accessible marketing visuals."
   },
   {
     id: "7201605214569709569",
     title: "Introduction to Generative AI Studio",
+    institution: "Simplilearn",
     category: "Prompt & Studio Craft",
     workImpact: "Equips me to build repeatable prompt structures and fine-tuned studio workflows for producing consistent, on-brand concept art, illustrations, and AI-powered web application experiences."
   },
   {
     id: "7183433888868827136",
     title: "Generative AI: The Evolution of Thoughtful Online Search",
+    institution: "LinkedIn Learning",
     category: "Research & Discovery",
     workImpact: "Accelerates early-stage creative discovery—allowing me to gather industry benchmarks, visual references, and domain knowledge rapidly while critically verifying accuracy before designing."
   },
   {
     id: "7168183042644099074",
     title: "Augment Reality in the Classroom",
+    institution: "Adobe",
     category: "Interactive AR Design",
     workImpact: "Strengthens how I architect interactive 3D and Augmented Reality prototypes in Adobe Aero so complex spatial concepts feel intuitive, tactile, and engaging for first-time viewers."
   },
   {
     id: "7163038683367915520",
     title: "Generative AI in the Classroom",
+    institution: "Adobe",
     category: "Visual Learning & UX",
     workImpact: "Improves how I design educational apps, language-learning tools, and step-by-step infographics—using AI-assisted visual clarity to make unfamiliar concepts effortless to learn."
   },
   {
     id: "6845641594125848576",
     title: "Introduction to Graphic Design - Dimension",
+    institution: "LinkedIn Learning",
     category: "3D Product Visualization",
     workImpact: "Directly powers my photorealistic 3D product staging, lighting, and material renders in Adobe Dimension—turning flat brand graphics into lifelike product scenes for campaigns and launches."
   }

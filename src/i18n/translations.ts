@@ -18,14 +18,16 @@ export const translations = {
     about: {
       title: 'About Me',
       subtitle: 'The Creative Journey',
-      description: 'I am a highly creative and multitalented Senior Graphic Designer with more than 10 years of experience in managing graphic design projects from inception to execution. Certified in Adobe AI Software like Adobe Firefly & Adobe Aero (Augmented Reality). Extensive experience in managing other designers and teams, with a deep understanding of Adobe Creative Suite, Infographic Design, and Generative AI workflows.',
+      description: 'I am a highly creative and multitalented Senior Graphic Designer with more than 10 years of experience in managing graphic design projects from inception to execution. Certified in Adobe AI Software like Adobe Firefly & Adobe Aero (Augmented Reality), I hold 10 certifications in Generative AI, Intelligent Agents, AI Strategy, AR, and 3D Design from the University of Maryland (Smith School of Business), KI-Campus, appliedAI Institute for Europe, Great Learning Academy, Simplilearn, LinkedIn Learning, and Adobe. Extensive experience in managing other designers and teams, with a deep understanding of Adobe Creative Suite, Infographic Design, and Generative AI workflows.',
       contact: 'Get In Touch',
       stats: {
         experience: 'Years Experience',
         projects: 'Projects Delivered',
         tools: 'AI Tools Mastered',
         certifications: 'Certifications'
-      }
+      },
+      certificationsHeading: 'Certifications & Institutions',
+      viewAllCertifications: 'View Full Details'
     },
     skills: {
       title: 'Skills & Tools',
@@ -102,7 +104,7 @@ export const translations = {
     },
     voiceover: {
       intro: "Welcome to my interactive portfolio. I am Georgekutty M C, a Senior Graphic Designer. I transform ideas into visually stunning realities with over 10 years of expertise, supercharged by Generative AI and Augmented Reality.",
-      about: "About me. I am a highly creative and multitalented Senior Graphic Designer with more than 10 years of experience in managing graphic design projects from inception to execution.",
+      about: "About me. I am a highly creative and multitalented Senior Graphic Designer with more than 10 years of experience in managing graphic design projects from inception to execution. I also hold 10 certifications in AI, AR, and 3D Design from the University of Maryland, KI-Campus, appliedAI Institute for Europe, Great Learning Academy, Simplilearn, LinkedIn Learning, and Adobe.",
       skills: "My skills. I have a comprehensive toolkit combining traditional graphic design mastery with cutting-edge Generative AI capabilities. My arsenal includes Adobe Firefly, Midjourney, Adobe Creative Suite, and more.",
       experience: "My experience. A decade of delivering excellence across global brands and creative agencies.",
       education: "My education. My academic background and qualifications.",
@@ -128,14 +130,16 @@ export const translations = {
     about: {
       title: 'Über mich',
       subtitle: 'Die kreative Reise',
-      description: 'Ich bin ein hochkreativer und vielseitiger Senior Grafikdesigner mit mehr als 10 Jahren Erfahrung in der Leitung von Grafikdesignprojekten von der Konzeption bis zur Ausführung. Zertifiziert in Adobe AI Software wie Adobe Firefly & Adobe Aero (Augmented Reality). Umfangreiche Erfahrung in der Führung anderer Designer und Teams mit einem tiefen Verständnis von Adobe Creative Suite, Infografik-Design und generativen KI-Workflows.',
+      description: 'Ich bin ein hochkreativer und vielseitiger Senior Grafikdesigner mit mehr als 10 Jahren Erfahrung in der Leitung von Grafikdesignprojekten von der Konzeption bis zur Ausführung. Zertifiziert in Adobe AI Software wie Adobe Firefly & Adobe Aero (Augmented Reality), halte ich 10 Zertifizierungen in Generativer KI, Intelligenten Agenten, KI-Strategie, AR und 3D-Design von der University of Maryland (Smith School of Business), KI-Campus, appliedAI Institute for Europe, Great Learning Academy, Simplilearn, LinkedIn Learning und Adobe. Umfangreiche Erfahrung in der Führung anderer Designer und Teams mit einem tiefen Verständnis von Adobe Creative Suite, Infografik-Design und generativen KI-Workflows.',
       contact: 'Kontakt aufnehmen',
       stats: {
         experience: 'Jahre Erfahrung',
         projects: 'Gelieferte Projekte',
         tools: 'Beherrschte KI-Tools',
         certifications: 'Zertifizierungen'
-      }
+      },
+      certificationsHeading: 'Zertifizierungen & Institutionen',
+      viewAllCertifications: 'Alle Details ansehen'
     },
     skills: {
       title: 'Fähigkeiten & Werkzeuge',
@@ -212,7 +216,7 @@ export const translations = {
     },
     voiceover: {
       intro: "Willkommen in meinem interaktiven Portfolio. Ich bin Georgekutty M C, ein Senior Grafikdesigner. Ich verwandle Ideen in visuell atemberaubende Realitäten mit über 10 Jahren Erfahrung, verstärkt durch Generative KI und Augmented Reality.",
-      about: "Über mich. Ich bin ein hochkreativer und vielseitiger Senior Grafikdesigner mit mehr als 10 Jahren Erfahrung in der Leitung von Grafikdesignprojekten von der Konzeption bis zur Ausführung.",
+      about: "Über mich. Ich bin ein hochkreativer und vielseitiger Senior Grafikdesigner mit mehr als 10 Jahren Erfahrung in der Leitung von Grafikdesignprojekten von der Konzeption bis zur Ausführung. Zudem habe ich 10 Zertifizierungen in KI, AR und 3D-Design von der University of Maryland, KI-Campus, appliedAI Institute for Europe, Great Learning Academy, Simplilearn, LinkedIn Learning und Adobe erworben.",
       skills: "Meine Fähigkeiten. Ein umfassendes Toolkit, das traditionelle Grafikdesign-Meisterschaft mit modernsten generativen KI-Fähigkeiten kombiniert. Mein Arsenal umfasst Adobe Firefly, Midjourney, Adobe Creative Suite und mehr.",
       experience: "Meine Erfahrung. Ein Jahrzehnt der Exzellenz bei globalen Marken und Kreativagenturen.",
       education: "Meine Bildung. Mein akademischer Hintergrund und Qualifikationen.",
